@@ -1,0 +1,46 @@
+{
+  "name": "pi-terminal-bell",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@11.1.2",
+  "description": "A tiny Pi extension that rings your terminal when Pi is ready.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samohovets/pi-terminal-bell.git"
+  },
+  "bugs": {
+    "url": "https://github.com/samohovets/pi-terminal-bell/issues"
+  },
+  "homepage": "https://github.com/samohovets/pi-terminal-bell#readme",
+  "keywords": [
+    "pi-package",
+    "pi-coding-agent",
+    "terminal",
+    "bell",
+    "notification"
+  ],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "check": "pnpm typecheck && pnpm test"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "0.80.6",
+    "@types/node": "22.20.1",
+    "typescript": "5.9.3",
+    "vitest": "4.1.10"
+  }
+}
