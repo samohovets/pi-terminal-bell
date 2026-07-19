@@ -1,18 +1,23 @@
-# 🔔 pi-terminal-bell
+# 🔔 pi-terminal-bell (archived)
+
+> [!IMPORTANT]
+> Development moved to [`@noice-tech/pi-terminal-bell`](https://github.com/noice-tech/noice-pi/tree/main/packages/terminal-bell) from source snapshot [`63e5b6d`](https://github.com/samohovets/pi-terminal-bell/commit/63e5b6d68c9689f5609af15620bbbd7f7708e4db). This repository is retained as the read-only history and provenance record.
 
 A tiny [Pi](https://github.com/earendil-works/pi) extension that rings your terminal when Pi is ready.
 
 ## Install
 
 ```sh
-pi install git:github.com/samohovets/pi-terminal-bell
+pi install npm:@noice-tech/pi-terminal-bell
 ```
 
-Or pin a release:
+Or pin the initial Noice release:
 
 ```sh
-pi install git:github.com/samohovets/pi-terminal-bell@v0.1.0
+pi install npm:@noice-tech/pi-terminal-bell@1.0.0
 ```
+
+Existing Git installations continue to resolve this historical source, but migrate to the npm package for maintained releases.
 
 ## How it works
 
